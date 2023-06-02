@@ -253,7 +253,7 @@ Example:
   #}
 }
 ```
-Language rules:
+# ენის წესები
 
 ### Array indexing
 Array indexing starts from 1 not 0 like in most programming languages.
