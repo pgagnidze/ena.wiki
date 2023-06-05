@@ -18,4 +18,4 @@
 4. [ენის წესები](https://github.com/pgagnidze/ena/wiki/%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%AC%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 
 ## ლიცენზია
-ენა ლიცენზირებულია [GPL-3.0](https://github.com/pgagnidze/ena/blob/main/LICENSE) ლიცენზიით
+ენა ლიცენზირებულია GPL-3.0 ლიცენზიით. დამატებითი ინფორმაცია იხილეთ [LICENSE](https://github.com/pgagnidze/ena/blob/main/LICENSE) ფაილში.
